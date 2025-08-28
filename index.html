@@ -10,6 +10,28 @@
       src="https://kit.fontawesome.com/9152de16db.js"
       crossorigin="anonymous"
     ></script>
+    <style>
+    swiper-container {
+      width: 100%;
+      height: 100%;
+    }
+
+    swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
   </head>
 
   <body>
@@ -52,5 +74,24 @@
         </div>
       </nav>
     </nav>
+    <div class="slide">
+      <swiper-container class="mySwiper" pagination="true" pagination-clickable="true" navigation="true" space-between="30"
+    centered-slides="true" autoplay-delay="2500" autoplay-disable-on-interaction="false">
+    <swiper-slide>
+        <img src="https://i.pinimg.com/736x/f8/96/41/f89641b86d3783188ba4d0648d78cb37.jpg" alt="">
+    </swiper-slide>
+    <swiper-slide>
+        <img src="https://i.pinimg.com/1200x/f9/b5/1b/f9b51b612f67f04c3631379b582202f4.jpg" alt="">
+    </swiper-slide>
+    <swiper-slide>Slide 3</swiper-slide>
+    <swiper-slide>Slide 4</swiper-slide>
+    <swiper-slide>Slide 5</swiper-slide>
+    <swiper-slide>Slide 6</swiper-slide>
+    <swiper-slide>Slide 7</swiper-slide>
+    <swiper-slide>Slide 8</swiper-slide>
+    <swiper-slide>Slide 9</swiper-slide>
+      </swiper-container>
+      <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+    </div>
   </body>
 </html>
